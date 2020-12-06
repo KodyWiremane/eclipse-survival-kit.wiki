@@ -80,7 +80,7 @@ div[role="complementary"] a[data-hook="deviation_link"] img[alt][style]
 }
 ```
 
-### If you want to know how far into a gallery the endless scrolling has taken you, these rules will add ordinal numbers above thumbnail labels:
+### <s>If you want to know how far into a gallery the endless scrolling has taken you, these rules will add ordinal numbers above thumbnail labels</s> (Outdated):
 
 ```css
 div[data-hook="gallection_folder"]
